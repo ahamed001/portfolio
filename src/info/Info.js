@@ -55,6 +55,7 @@ export const info = {
     ],
     bio: `Hello! I'm Ahamed Irfan, a Full Stack Developer with ${getExperienceText()}+ years of experience building web and mobile applications. I work across the frontend and backend, primarily using React, JavaScript, Node.js, Express, MongoDB, and Flutter.
     My experience includes building business management systems, POS and inventory platforms, multi-platform travel applications, e-commerce products, and mobile applications. I've developed REST APIs, implemented JWT-based authentication across backend projects, integrated third-party services such as Razorpay, and worked with real-time communication using Socket.IO.
+    I also use AI-assisted development tools like Claude Code and ChatGPT for code exploration, debugging, reviewing implementation approaches, and improving development productivity.
     I enjoy understanding how complete products work, solving practical engineering problems, and improving application functionality and performance.`,
     skills:
     {
